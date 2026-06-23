@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Travel Planner - Find your perfect destination and plan your trip.">
+  <meta name="keywords" content="travel, planner, destination, holiday, vacation">
+  <meta name="author" content="Your Name">
+  <meta property="og:title" content="Smart Travel Planner">
+  <meta property="og:description" content="Plan your dream vacation with Smart Travel Planner.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://smart-travel-planner-demo.netlify.app">
+  <meta name="theme-color" content="#2563eb">
+  <title>Smart Travel Planner | Home</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Travel<span>Planner</span></a>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Discover Your Next Adventure</h1>
+      <p>Explore the best destinations around the world and plan your trip with our smart tools.</p>
+      <a href="destinations.html" class="btn btn-large">Explore Destinations</a>
+    </div>
+  </section>
+
+  <!-- Mini Apps Section -->
+  <section class="mini-apps-section">
+    <div class="container apps-container">
+      <!-- Weather App -->
+      <div class="app-card weather-app">
+        <h2>Weather Forecast</h2>
+        <div class="app-content">
+          <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name...">
+            <button id="search-weather-btn"><i class="fas fa-search"></i></button>
+          </div>
+          <div id="weather-result" class="weather-result">
+            <!-- Weather data will be displayed here -->
+            <p class="text-muted">Search a city for travel recommendations.</p>
+          </div>
+          <div class="recent-searches">
+            <p>Recent: <span id="recent-cities"></span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checklist App -->
+      <div class="app-card checklist-app">
+        <h2>Travel Checklist</h2>
+        <div class="app-content">
+          <div class="add-item-box">
+            <input type="text" id="checklist-input" placeholder="Add a new item...">
+            <button id="add-item-btn"><i class="fas fa-plus"></i></button>
+          </div>
+          <div class="checklist-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Pending</button>
+            <button class="filter-btn" data-filter="completed">Packed</button>
+          </div>
+          <ul id="checklist-items" class="checklist-items">
+            <!-- Items injected by JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h2>TravelPlanner</h2>
+        <p>Your ultimate travel companion.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Smart Travel Planner. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+  <script src="js/weather.js"></script>
+  <script src="js/checklist.js"></script>
+</body>
+</html>

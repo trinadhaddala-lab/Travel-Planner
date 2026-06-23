@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Travel Planner | Destinations</title>
+  <meta name="description" content="Explore popular destinations and exclusive travel packages.">
+  <meta name="keywords" content="destinations, travel packages, tourism, vacation spots">
+  <meta name="author" content="Your Name">
+  <meta property="og:title" content="Smart Travel Planner | Destinations">
+  <meta property="og:description" content="Explore popular destinations and exclusive travel packages.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://smart-travel-planner-demo.netlify.app/destinations.html">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Travel<span>Planner</span></a>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destinations.html" class="active">Destinations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slider Section -->
+  <section class="slider-section">
+    <div class="container">
+      <h2 class="section-title">Popular Destinations</h2>
+      <div class="slider-container">
+        <div class="slider-wrapper" id="slider">
+          <div class="slide"><img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80" alt="Paris" loading="lazy"><div class="slide-caption">Paris, France</div></div>
+          <div class="slide"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai" loading="lazy"><div class="slide-caption">Dubai, UAE</div></div>
+          <div class="slide"><img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80" alt="Tokyo" loading="lazy"><div class="slide-caption">Tokyo, Japan</div></div>
+        </div>
+        <button class="slider-btn prev-btn" id="prev-slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn" id="next-slide"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Budget Calculator -->
+  <section class="budget-section bg-light">
+    <div class="container">
+      <h2 class="section-title">Travel Budget Calculator</h2>
+      <div class="calculator-card">
+        <form id="budget-form">
+          <div class="form-group">
+            <label>Destination Region</label>
+            <select id="region">
+              <option value="europe">Europe</option>
+              <option value="asia">Asia</option>
+              <option value="americas">Americas</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Number of Days</label>
+            <input type="number" id="days" min="1" value="7">
+          </div>
+          <div class="form-group">
+            <label>Travel Style</label>
+            <select id="style">
+              <option value="budget">Budget</option>
+              <option value="standard">Standard</option>
+              <option value="luxury">Luxury</option>
+            </select>
+          </div>
+          <button type="button" class="btn" id="calc-btn">Calculate Estimated Budget</button>
+        </form>
+        <div class="calc-result" id="calc-result" style="display:none; margin-top:20px;">
+          <h3>Estimated Total: $<span id="total-budget">0</span></h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="packages-section">
+    <div class="container">
+      <h2 class="section-title">Exclusive Packages</h2>
+      <div class="cards-grid">
+        <div class="package-card">
+          <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=400&q=80" alt="Beach" loading="lazy">
+          <div class="card-body">
+            <h3>Tropical Getaway</h3>
+            <p>7 Days in Maldives</p>
+            <button class="btn view-details-btn" data-title="Tropical Getaway" data-desc="Enjoy 7 wonderful days in the Maldives with our premium package including flights and resort stays.">View Details</button>
+          </div>
+        </div>
+        <div class="package-card">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=400&q=80" alt="Mountain" loading="lazy">
+          <div class="card-body">
+            <h3>Mountain Trek</h3>
+            <p>10 Days in Swiss Alps</p>
+            <button class="btn view-details-btn" data-title="Mountain Trek" data-desc="A thrilling 10-day adventure across the Swiss Alps. Includes guided tours and accommodations.">View Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal" id="package-modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 id="modal-title">Package Name</h2>
+      <p id="modal-desc">Package details here.</p>
+      <button class="btn">Book Now</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand"><h2>TravelPlanner</h2></div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>

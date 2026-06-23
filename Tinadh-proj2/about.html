@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Travel Planner | About Us</title>
+  <meta name="description" content="Learn more about Smart Travel Planner - your ultimate companion for exploring the world.">
+  <meta name="keywords" content="about us, travel, planner, destination, holiday, vacation">
+  <meta name="author" content="Your Name">
+  <meta property="og:title" content="Smart Travel Planner | About Us">
+  <meta property="og:description" content="Learn more about Smart Travel Planner - your ultimate companion for exploring the world.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://smart-travel-planner-demo.netlify.app/about.html">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Travel<span>Planner</span></a>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about-hero">
+    <div class="container">
+      <h1 class="section-title">About Us</h1>
+      <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">We are passionate about travel and making your dream vacations a reality. Our platform provides smart tools to help you plan, budget, and organize your trips seamlessly.</p>
+    </div>
+  </section>
+
+  <!-- Animated Counters -->
+  <section class="stats-section">
+    <div class="container stats-container" id="stats-container">
+      <div class="stat-box">
+        <i class="fas fa-globe-americas fa-3x"></i>
+        <h3 class="counter" data-target="150">0</h3>
+        <p>Countries</p>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-map-marked-alt fa-3x"></i>
+        <h3 class="counter" data-target="3500">0</h3>
+        <p>Tours Completed</p>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-smile fa-3x"></i>
+        <h3 class="counter" data-target="9500">0</h3>
+        <p>Happy Travelers</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h2>TravelPlanner</h2>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+</body>
+</html>
